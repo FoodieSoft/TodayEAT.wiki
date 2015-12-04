@@ -4,8 +4,8 @@ Dicho proyecto se trata de una **actividad académica** para la asignatura de In
 
 Puedes encontrarnos en: Página web: https://sites.google.com/site/foodiesoft/ Twitter: https://twitter.com/FoodieSoft Google Groups: https://groups.google.com/forum/#!forum/foodie-soft-group
 
-# ACTAS
-## [Acta 1: 02/12/2015](https://drive.google.com/open?id=1IWjqkUkjiXgUrgP6rqK97o9dmucrT6-uqmAlqKVylJQ)
-## [Acta 2: 03/12/2015](https://drive.google.com/open?id=1IWjqkUkjiXgUrgP6rqK97o9dmucrT6-uqmAlqKVylJQ)
+## ACTAS
+### [Acta 1: 02/12/2015](https://drive.google.com/open?id=1IWjqkUkjiXgUrgP6rqK97o9dmucrT6-uqmAlqKVylJQ)
+### [Acta 2: 03/12/2015](https://drive.google.com/open?id=1IWjqkUkjiXgUrgP6rqK97o9dmucrT6-uqmAlqKVylJQ)
 
-# ESPECIFICACION DE LOS REQUISITOS
+## ESPECIFICACION DE LOS REQUISITOS
