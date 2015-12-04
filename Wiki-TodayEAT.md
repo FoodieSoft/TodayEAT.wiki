@@ -4,4 +4,9 @@ Se trata de una aplicación que nos permite generar menús de 3 comidas para un 
 
 Dicho proyecto se trata de una **actividad académica** para la asignatura de Ingeniería de Software 2.
 Esta práctica pertenece al grupo **3C.G1.02** de Ingeniería de Software 2.
+
+Puedes encontrarnos en:
+Página web: https://sites.google.com/site/foodiesoft/
+Twitter: https://twitter.com/FoodieSoft
+Google Groups: https://groups.google.com/forum/#!forum/foodie-soft-group
  
