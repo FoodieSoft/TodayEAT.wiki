@@ -9,3 +9,4 @@ Puedes encontrarnos en: Página web: https://sites.google.com/site/foodiesoft/ T
 #### [Acta 2: 03/12/2015](https://drive.google.com/open?id=1IWjqkUkjiXgUrgP6rqK97o9dmucrT6-uqmAlqKVylJQ)
 
 ## ESPECIFICACION DE LOS REQUISITOS
+#### [Requisitos de usuario](https://drive.google.com/open?id=1IjtSrCtfpLo2ibYYqp8Uis9e00YYxodu2MS4OZMDtmw)
