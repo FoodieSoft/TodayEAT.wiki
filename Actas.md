@@ -1,0 +1,1 @@
+En esta página estarán disponibles las actas de todos los días de trabajo, desglosadas por el trabajo realizado de cada uno de los integrantes.
