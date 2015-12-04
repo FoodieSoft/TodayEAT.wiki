@@ -1,1 +1,0 @@
-En esta página estarán disponibles las actas de todos los días de trabajo en FoodieSoft.
