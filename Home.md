@@ -34,9 +34,9 @@ Puedes encontrarnos en:
 #### [Modelo de calidad elegido](https://drive.google.com/open?id=0B30XicTIqQM7NlRqeHZVOVhQREE)
 #### [Cuestionario de evaluación de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfdklKQjA1RWhLZTA)
 
-#### [Evaluación inicial de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfXzJuN1VwLXNIdmc)
-#### [Evaluación final de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfaWQyWDczdmxRa2M)
-#### [Comparación de evaluaciones](https://drive.google.com/open?id=0B0MkHzFTw2dfX3VOdm00M3JiOFk)
+#### [1. Evaluación inicial de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfXzJuN1VwLXNIdmc)
+#### [2. Evaluación final de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfaWQyWDczdmxRa2M)
+#### [3. Comparación de evaluaciones](https://drive.google.com/open?id=0B0MkHzFTw2dfX3VOdm00M3JiOFk)
 
 ## GESTIÓN DE LA CONFIGURACIÓN
 
