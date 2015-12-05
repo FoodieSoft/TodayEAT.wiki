@@ -3,9 +3,9 @@ Esta Wiki contiene toda la información y toda la documentación generada para e
 Dicho proyecto se trata de una **actividad académica** para la asignatura de Ingeniería de Software 2. Esta práctica pertenece al grupo **3C.G1.02** de Ingeniería de Software 2.
 
 Puedes encontrarnos en: 
-Página web: https://sites.google.com/site/foodiesoft/ 
-Twitter: https://twitter.com/FoodieSoft 
-Google Groups: https://groups.google.com/forum/#!forum/foodie-soft-group
+**Página web:** https://sites.google.com/site/foodiesoft/ 
+**Twitter:** https://twitter.com/FoodieSoft 
+**Google Groups:** https://groups.google.com/forum/#!forum/foodie-soft-group
 
 ## ACTAS
 #### [Acta 1: 02/12/2015](https://drive.google.com/open?id=1IWjqkUkjiXgUrgP6rqK97o9dmucrT6-uqmAlqKVylJQ)
