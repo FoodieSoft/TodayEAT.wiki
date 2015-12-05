@@ -6,7 +6,7 @@ Puedes encontrarnos en: Página web: https://sites.google.com/site/foodiesoft/ T
 
 ## ACTAS
 #### [Acta 1: 02/12/2015](https://drive.google.com/open?id=1IWjqkUkjiXgUrgP6rqK97o9dmucrT6-uqmAlqKVylJQ)
-#### [Acta 2: 03/12/2015](https://drive.google.com/open?id=1IWjqkUkjiXgUrgP6rqK97o9dmucrT6-uqmAlqKVylJQ)
+#### [Acta 2: 03/12/2015](https://drive.google.com/open?id=1i-N9e1dylI2B62zXKpVZnLhkON2ut-b5OTpWoWJpH2A)
 #### [Acta 3: 04/12/2015](https://drive.google.com/open?id=1vEVEyjXlK2bTBWwZnpiimuDCkTLwz25Z0L0VgnA-_7s)
 
 ## ESPECIFICACION DE LOS REQUISITOS
