@@ -31,8 +31,8 @@ Puedes encontrarnos en:
 ## CASOS DE USO
 
 ## GESTIÓN DE LA CALIDAD
-#### [Modelo de calidad elegido](https://drive.google.com/open?id=0B30XicTIqQM7bVh3b1NSQWxaQTQ)
-#### [Cuestionario de evaluación de calidad](https://drive.google.com/open?id=0B30XicTIqQM7bVh3b1NSQWxaQTQ)
+#### [Modelo de calidad elegido](https://drive.google.com/open?id=0B30XicTIqQM7NlRqeHZVOVhQREE)
+#### [Cuestionario de evaluación de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfdklKQjA1RWhLZTA)
 
 ## GESTIÓN DE LA CONFIGURACIÓN
 
