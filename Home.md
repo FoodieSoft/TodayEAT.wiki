@@ -35,6 +35,7 @@ Puedes encontrarnos en:
 #### [Cuestionario de evaluación de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfdklKQjA1RWhLZTA)
 
 #### [1. Evaluación inicial de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfXzJuN1VwLXNIdmc)
+#### [Mejora de calidad de procesos](https://drive.google.com/open?id=0B30XicTIqQM7ZXFzWnFkbmt1NXM)
 #### [2. Evaluación final de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfaWQyWDczdmxRa2M)
 #### [3. Comparación de evaluaciones](https://drive.google.com/open?id=0B0MkHzFTw2dfX3VOdm00M3JiOFk)
 
