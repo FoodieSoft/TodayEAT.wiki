@@ -26,8 +26,8 @@ Puedes encontrarnos en:
 ### Modulo 1
 ### Modulo 2
 ### Modulo 3
-#### [Mejora de calidad de procesos](https://drive.google.com/open?id=0B30XicTIqQM7ZXFzWnFkbmt1NXM)
 
+----------------------------------------------------------------
 ## CASOS DE USO
 
 ## GESTIÓN DE LA CALIDAD
