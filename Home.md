@@ -49,6 +49,7 @@ Puedes encontrarnos en:
 #### [3. Comparación de evaluaciones](https://drive.google.com/open?id=0B0MkHzFTw2dfX3VOdm00M3JiOFk)
 
 ## GESTIÓN DE LA CONFIGURACIÓN
+#### [Documento de gestión de configuración](https://drive.google.com/open?id=0B30XicTIqQM7TkNOV0xPa2RKWk0)
 
 ## MANTENIMIENTO
 En este proyecto no vamos a hacer mantenimiento del software
