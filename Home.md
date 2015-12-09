@@ -23,6 +23,9 @@ Puedes encontrarnos en:
 ## PLANIFICACIÓN Y COSTES
 #### [Planificación y costes](https://drive.google.com/open?id=0B30XicTIqQM7bVh3b1NSQWxaQTQ)
 
+## CASOS DE USO
+#### [Diagramas de casos de uso](https://drive.google.com/open?id=0B30XicTIqQM7LVg4ODJMRHk1cUk)
+
 ## DESARROLLO DEL PROYECTO
 #### [Procesos escogidos de ISO 12207](https://drive.google.com/open?id=0B30XicTIqQM7R1k2enkyWkluWjQ)
 
@@ -36,9 +39,6 @@ Puedes encontrarnos en:
 #### [Script creación de los usuarios](https://drive.google.com/open?id=1pk-fs3xuRpOVBcky8NDanzfq_bwueizmU4fqyDqMO7w)
 #### [Script creación de recetas](https://drive.google.com/open?id=1CaVHtnpvhglNfULk4xemcH-TRG0zYQizIhKk7uOfQPU)
 ----------------------------------------------------------------
-## CASOS DE USO
-#### [Diagramas de casos de uso](https://drive.google.com/open?id=0B30XicTIqQM7LVg4ODJMRHk1cUk)
-
 ## GESTIÓN DE LA CALIDAD
 #### [Modelo de calidad elegido](https://drive.google.com/open?id=0B30XicTIqQM7NlRqeHZVOVhQREE)
 #### [Cuestionario de evaluación de calidad](https://drive.google.com/open?id=0B0MkHzFTw2dfdklKQjA1RWhLZTA)
