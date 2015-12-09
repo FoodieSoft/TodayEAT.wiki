@@ -29,6 +29,10 @@ Puedes encontrarnos en:
 ### Modulo 2
 ### Modulo 3
 
+## CREACIÓN DE LA BASE DE DATOS
+#### [Script creación de la base de datos](https://drive.google.com/open?id=15_lXYh8kT3RfSnriCeQSvStdzO1iKGTTG_JAnFEgGvE)
+#### [Script creación de los usuarios](https://drive.google.com/open?id=1pk-fs3xuRpOVBcky8NDanzfq_bwueizmU4fqyDqMO7w)
+#### [Script creación de recetas](https://drive.google.com/open?id=1CaVHtnpvhglNfULk4xemcH-TRG0zYQizIhKk7uOfQPU)
 ----------------------------------------------------------------
 ## CASOS DE USO
 
