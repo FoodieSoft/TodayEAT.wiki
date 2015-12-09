@@ -15,7 +15,7 @@ Puedes encontrarnos en:
 #### [Acta 5: 09/12/2015](https://drive.google.com/open?id=1sXN5LI4mX9OAE3s-6atHSFkUKFAispzCvlI3Cr5hY-I)
 
 ## DOCUMENTACIÓN DEL PROYECTO
-#### [Documentación](https://drive.google.com/open?id=0B30XicTIqQM7R2tiRHdaZFYwRkE)
+#### [Documentación](https://drive.google.com/open?id=0B4uSQDl-s07wT3hRSU9HUFlvVVE)
 
 ## ESPECIFICACIÓN DE LOS REQUISITOS
 #### [Requisitos de usuario](https://drive.google.com/open?id=1IjtSrCtfpLo2ibYYqp8Uis9e00YYxodu2MS4OZMDtmw)
