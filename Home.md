@@ -35,6 +35,7 @@ Puedes encontrarnos en:
 #### [Script creación de recetas](https://drive.google.com/open?id=1CaVHtnpvhglNfULk4xemcH-TRG0zYQizIhKk7uOfQPU)
 ----------------------------------------------------------------
 ## CASOS DE USO
+[DIagramas de casos de uso](https://drive.google.com/open?id=0B30XicTIqQM7LVg4ODJMRHk1cUk)
 
 ## GESTIÓN DE LA CALIDAD
 #### [Modelo de calidad elegido](https://drive.google.com/open?id=0B30XicTIqQM7NlRqeHZVOVhQREE)
