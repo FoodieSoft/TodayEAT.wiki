@@ -25,9 +25,11 @@ Puedes encontrarnos en:
 
 ## DESARROLLO DEL PROYECTO
 #### [Procesos escogidos de ISO 12207](https://drive.google.com/open?id=0B30XicTIqQM7R1k2enkyWkluWjQ)
-### Modulo 1
-### Modulo 2
-### Modulo 3
+
+## MODULOS DEL PROYECTO
+#### [Modulo 1: Diagramas](https://drive.google.com/open?id=0B4uSQDl-s07wYXpZQWZCcnZmdEk)
+#### [Modulo 2: Diagramas](https://drive.google.com/open?id=0B4uSQDl-s07wXzRYWVFZRkRPYzg)
+#### [Modulo 3: Diagramas](https://drive.google.com/open?id=0B4uSQDl-s07wWDFQUlRPTHg2c0k)
 
 ## CREACIÓN DE LA BASE DE DATOS
 #### [Script creación de la base de datos](https://drive.google.com/open?id=15_lXYh8kT3RfSnriCeQSvStdzO1iKGTTG_JAnFEgGvE)
